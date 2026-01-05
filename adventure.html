@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adventure | Himachal Tourism</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height:1.8;
+  color:#333;
+}
+h1,h2,h3,h4{margin:0}
+
+/* HERO */
+.hero{
+  position:relative;
+}
+.hero img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+}
+.hero h1{
+  position:absolute;
+  bottom:30px;
+  left:40px;
+  color:#fff;
+  font-size:42px;
+  background:rgba(0,0,0,0.55);
+  padding:12px 25px;
+  border-radius:5px;
+}
+
+/* SECTION */
+.section{
+  padding:70px 80px;
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.section img{
+  width:100%;
+  border-radius:10px;
+  min-height:250px;
+  object-fit:cover;
+}
+
+/* DARK */
+.section.dark{
+  background:#000;
+  color:#fff;
+  grid-template-columns:1fr 2fr;
+}
+
+/* LIST SECTION */
+.text-section{
+  padding:60px 80px;
+}
+.text-section h4{
+  margin-top:25px;
+  color:#1a6f4a;
+}
+
+/* CARD GRID */
+.card-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  padding:60px 80px;
+}
+.card{
+  position:relative;
+  height:260px;
+  border-radius:12px;
+  overflow:hidden;
+}
+.card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.card-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.card-overlay h3{
+  font-size:28px;
+}
+.card-overlay span{
+  width:40px;
+  height:3px;
+  background:red;
+  margin:10px 0;
+}
+
+/* FOOTER */
+.footer{
+  background:#111;
+  color:#ccc;
+  padding:40px;
+  text-align:center;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .section,.section.dark{
+    grid-template-columns:1fr;
+    padding:40px 25px;
+  }
+  .card-grid{
+    grid-template-columns:1fr;
+    padding:40px 25px;
+  }
+  .hero h1{
+    font-size:28px;
+    left:20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="images/hero.jpg" alt="Adventure in Himachal Pradesh">
+  <h1>Adventure in Himachal</h1>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+  <p>
+    Himachal Pradesh offers breathtaking adventure experiences.
+    Its mountains, rivers and valleys make it one of India’s
+    top adventure destinations.
+  </p>
+  <img src="images/rafting.jpg" alt="River Rafting in Himachal">
+</section>
+
+<!-- DARK SECTION -->
+<section class="section dark">
+  <p>
+    Paragliding at Bir Billing, skiing in Solang Valley and trekking
+    in Spiti attract thrill seekers from all over the world.
+  </p>
+  <img src="images/skiing.jpg" alt="Skiing in Solang Valley">
+</section>
+
+<!-- ACTIVITIES -->
+<section class="text-section">
+  <h4>Trekking</h4>
+  <p>Triund, Hampta Pass and Pin Parvati are popular trekking routes.</p>
+
+  <h4>Paragliding</h4>
+  <p>Bir Billing is one of the best paragliding sites in the world.</p>
+
+  <h4>River Rafting</h4>
+  <p>Beas River offers thrilling white-water rafting.</p>
+
+  <h4>Skiing</h4>
+  <p>Solang Valley and Kufri are famous winter sports destinations.</p>
+
+  <h4>Camping</h4>
+  <p>Kasol and Tirthan Valley provide scenic camping experiences.</p>
+</section>
+
+<!-- CARDS -->
+<section class="card-grid">
+  <div class="card">
+    <img src="images/trekking.jpg" alt="Trekking in Himachal">
+    <div class="card-overlay">
+      <h3>Mountain Trails</h3>
+      <span></span>
+      <p>Explore</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://imgs.search.brave.com/KaMz0Wdr8wjCDcmkOl33K9t6pHCyTHCDOc-c2nmhEjo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9vbmxp/bmVkZWdyZWVzLnNh/bmRpZWdvLmVkdS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyMy8w/My9ob3ctdG8tY29u/bmVjdC13aXRoLW5h/dHVyZS1zcGlyaXR1/YWxpdHktMi5qcGc" alt="Camping in Himachal">
+    <div class="card-overlay">
+      <h3>Outdoor Camps</h3>
+      <span></span>
+      <p>Explore</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © 2026 Himachal Tourism | Adventure Page
+</footer>
+
+</body>
+</html>
